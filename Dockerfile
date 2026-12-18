@@ -1,4 +1,4 @@
-FROM node:26.15.0
+FROM node:26.15.1
 
 RUN apt-get update -y
 RUN apt-get install -y unzip curl ca-certificates xvfb x11-xkb-utils \
